@@ -26,6 +26,7 @@ The Monday scheduled task follows this file. It builds 14 posts for Tuesday to M
   - Seller tips (Scottish process explainers).
   - Proof posts covering price, marketing, speed and reviews.
   - Brand posts.
+  - 2 referral posts per week, on different days, while the £250 offer runs. The introduced seller must INSTRUCT Dunc before Christmas 2026 (the home can come to market in the new year), and the £250 is paid once their sale settles. Say "instruct", never "list". Set `refer=True`, with `foot_label="INTRODUCE A SELLER"` and `foot_url="duncanure.co.uk/refer"`. Vary the angle each week. No referral post after 24 December 2026.
 - Hard rules:
   - Never state a price against the Home Report value unless the price is BELOW it.
   - No "homes sold" volume claims.
