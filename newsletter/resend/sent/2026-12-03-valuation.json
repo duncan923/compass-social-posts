@@ -1,0 +1,13 @@
+{
+ "title": "Home sales up 7.9% in Dumfries and Galloway",
+ "preview_text": "Sales here rose faster than across Scotland. What could your home sell for?",
+ "issue_line": null,
+ "blocks": [
+  {"type": "text", "paras": [
+   "Registers of Scotland figures, published by the Scottish Government in October, show 7.9% more homes sold in Dumfries and Galloway in the year to June than in the year before. Across Scotland the rise was 2.8%.",
+   "A valuation gives you a free, no-obligation price for your home from the agent who would sell it, in person. I will come to you, look at it properly and tell you honestly what I think it would sell for.",
+   "If a move is on your mind for next year, that is a useful number to have."]},
+  {"type": "button", "text": "Book your free valuation", "url": "https://duncanure.co.uk/valuation"},
+  {"type": "signoff", "name": "Duncan"}
+ ]
+}
