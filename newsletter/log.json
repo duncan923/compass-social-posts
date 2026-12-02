@@ -68,7 +68,7 @@
  {
   "type": "newsletter",
   "issue": 9,
-  "send_date": "2026-12-01",
+  "send_date": "2026-12-02",
   "pillar": "What proper marketing looks like: the listing is the buyer's first viewing (first photo, floorplan, description)",
   "featured_listing": "22 Merse Avenue, Kirkcudbright (compass-estates.co.uk/property/781)",
   "refer_a_friend": true,
@@ -76,7 +76,8 @@
   "subject": "Buyers have already been round your house",
   "preview_text": "Why your listing is the first viewing, plus a bungalow on a corner plot in Kirkcudbright",
   "hubspot_email_id": 1472154893525,
-  "status": "draft in HubSpot, awaiting Duncan's review and scheduling"
+  "status": "sent through Resend by Claude on 2026-12-02 (HubSpot draft never sent; credits ran out)",
+  "resend_broadcast_id": "a9967732-63f8-400f-9b0c-cc5b79f925eb"
  },
  {
   "type": "valuation",

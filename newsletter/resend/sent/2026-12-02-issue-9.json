@@ -1,0 +1,39 @@
+{
+ "title": "Your Compass Guide, December 2026, Issue 9",
+ "preview_text": "Why your listing is the first viewing, plus a bungalow on a corner plot in Kirkcudbright",
+ "issue_line": "Issue 9 &nbsp;&middot;&nbsp; December 2026",
+ "blocks": [
+  {"type": "eyebrow_heading", "eyebrow": "In this issue", "heading": "Your buyer&rsquo;s first viewing happens on their phone"},
+  {"type": "text", "paras": [
+   "Long before anyone rings to book a viewing, they have already been round your house. They do it on their phone, usually in the evening, working through the photographs, the floorplan and the description in a few minutes. By the time they decide whether to view, most of their first impression has already formed. That is why I treat the listing as the first viewing, and give it the same care as the real one.",
+   "The first photograph does the most work. It is the one buyers see in a list of results, and it decides whether they stop scrolling. It needs to show the house from its best angle and in its best light, and at this time of year that means planning the shoot around the brightest part of the day rather than fitting it in whenever suits. The photographs that follow should walk a buyer through the home in the order they would see it on the day.",
+   "The floorplan answers the questions photographs cannot: how the rooms connect, how big the third bedroom really is, and whether the kitchen and living room work together. Buyers who understand the layout before they arrive tend to be the serious ones when they do.",
+   "The description should tell a buyer what it is like to live there, not repeat the list of features. It should lead with what makes the house different, take them through it in a sensible order and finish with the town or village around it. The practical details matter just as much: the heating, the council tax band, the parking and the fact that the Home Report is available. Leave them out and a buyer has to ask, and some will not bother.",
+   "Every home I sell is professionally photographed and fully marketed, on Rightmove from day one. If you are thinking about selling in the new year, a valuation is a sensible first step. I can tell you what your home is likely to sell for and what its listing should lead with. There is no obligation to proceed."]},
+  {"type": "author"},
+  {"type": "button", "text": "Book a valuation", "url": "https://duncanure.co.uk/valuation"},
+  {"type": "divider"},
+  {"type": "eyebrow_heading", "eyebrow": "Featured listing", "heading": "A bungalow on a corner plot in Kirkcudbright"},
+  {"type": "image", "src": "https://compassestates.10ninety.co.uk/PublicPropertyMedia/DisplayImage/17857?cropToFill=false&amp;useLargePhoto=true", "alt": "22 Merse Avenue, a three bedroom bungalow on a corner plot in Kirkcudbright", "link": "https://www.compass-estates.co.uk/property/781/3-bed-semi-detached-house-for-sale-merse-avenue-kirkcudbright/", "width": 520},
+  {"type": "text", "paras": [
+   "22 Merse Avenue is a three bedroom bungalow in a quiet residential street in Kirkcudbright, with everything on one level. Its listing starts outside, because that is where it stands apart. The house sits on a corner, with lawn running along two sides and a driveway against the boundary, so there is room for the cars, for children, for a vegetable patch or for a table in the sun.",
+   "Inside, the bedrooms, living room, kitchen and shower room all open off the hall, with cupboards for coats and boots. The living room has a big window with a fireplace as its focal point. The main bedroom is the longest of the three, the other two take a bed and wardrobes comfortably, and the shower room has been updated.",
+   "A heat pump heats the house and there are solar panels on the roof, and the energy report in the Home Report gives the detail on running costs. There is off-street parking, the council tax band is B, and the plot leaves room to extend, subject to the necessary consents. The harbour and the town&rsquo;s independent shops are within easy reach.",
+   "<strong>Offers over &pound;180,000.</strong>",
+   "View the full listing and photos on <a href=\"https://www.compass-estates.co.uk/property/781/3-bed-semi-detached-house-for-sale-merse-avenue-kirkcudbright/\" target=\"_blank\" style=\"color:#363c52;text-decoration:underline;\">compass-estates.co.uk</a>."]},
+  {"type": "divider"},
+  {"type": "eyebrow_heading", "eyebrow": "Refer a friend", "heading": "Know someone thinking of selling?", "align": "center"},
+  {"type": "text", "align": "center", "paras": ["Introduce them to me. If they instruct me to sell their home before Christmas, I will pay you &pound;250 as a thank you when their sale settles."]},
+  {"type": "button", "text": "How the referral works", "url": "https://duncanure.co.uk/refer"},
+  {"type": "divider"},
+  {"type": "eyebrow_heading", "eyebrow": "From the blog", "heading": "Selling an inherited house in Scotland"},
+  {"type": "text", "paras": [
+   "If you are the executor of a family home, you may be facing decisions nobody wanted to make, often for the first time. And an empty house is not free to keep while you wait, from Council Tax to insurance and heating.",
+   "This post explains who has the right to sell, what holding an empty home costs and the realistic routes to a sale, from the property side."]},
+  {"type": "button", "text": "Read the full post", "url": "https://duncanure.co.uk/blog/selling-inherited-property-scotland"},
+  {"type": "divider"},
+  {"type": "eyebrow_heading", "eyebrow": "Our latest listings", "heading": "Everything we have on the market", "align": "center"},
+  {"type": "text", "align": "center", "paras": ["Browse everything we have on the market right now in Dumfries &amp; Galloway and beyond."]},
+  {"type": "button", "text": "Have a look", "url": "https://www.compass-estates.co.uk/sales/"}
+ ]
+}

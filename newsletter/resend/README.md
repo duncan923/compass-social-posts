@@ -1,6 +1,6 @@
 # Sending through Resend
 
-Since 2 December 2026 the Your Compass Guide newsletter (Tuesday) and the valuation email (Thursday) are sent through Resend, not HubSpot. HubSpot marketing email credits ran out after one send.
+Since 2 December 2026 ALL marketing email (the Your Compass Guide newsletter on Tuesdays, the valuation email on Thursdays and anything else sent to the list) goes through Resend. Never create, clone or send a HubSpot marketing email: HubSpot credits ran out after one send, and the old HubSpot master template is retired. HubSpot stays the CRM (contacts, deals, list 20 as the subscriber source).
 
 ## Account facts
 - Resend team: theportfoliobrokers (free Marketing plan: up to 1,000 contacts, unlimited broadcasts).
