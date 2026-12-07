@@ -87,5 +87,18 @@
   "hubspot_email_id": 1475613987042,
   "resend_broadcast_id": "e20ddd2a-d925-42a8-9491-b2eaa9b9bd49",
   "note": "Moved to Resend on 2026-12-02; the HubSpot draft 1475613987042 is not used"
+ },
+ {
+  "type": "newsletter",
+  "issue": 10,
+  "send_date": "2026-12-08",
+  "pillar": "Local life in Dumfries and Galloway: winter is when you find out where you really live (questions to ask before moving within the region)",
+  "featured_listing": "The Park, Dundrennan (compass-estates.co.uk/property/679)",
+  "refer_a_friend": false,
+  "blog": "https://duncanure.co.uk/blog/solicitor-estate-agent-scotland",
+  "subject": "Winter is when you find out where you live",
+  "preview_text": "Why the quiet season is the best time to judge a place, plus a house near Dundrennan",
+  "resend_broadcast_id": "48fbafb8-2460-435f-afd9-8d6e1ddd35e3",
+  "status": "scheduled in Resend by Claude on 2026-12-07 for 2026-12-08 08:00 UK (08:00Z)"
  }
 ]
