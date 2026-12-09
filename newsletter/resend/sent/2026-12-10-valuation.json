@@ -1,0 +1,13 @@
+{
+ "title": "Sales agreed in Scotland are holding up",
+ "preview_text": "Scottish sales agreed are level with last year. What could your home sell for?",
+ "issue_line": null,
+ "blocks": [
+  {"type": "text", "paras": [
+   "Zoopla's latest figures, published on 30 November, show the number of sales agreed in Scotland is level with a year ago. Across the UK it is down 8%. Buyers here are still going ahead.",
+   "A valuation gives you a free, no-obligation price for your home from the agent who would sell it, in person. I will come to you, look round properly and give you an honest figure.",
+   "If a move is on the cards for next year, it is worth knowing where you stand now."]},
+  {"type": "button", "text": "Book your free valuation", "url": "https://duncanure.co.uk/valuation"},
+  {"type": "signoff", "name": "Duncan"}
+ ]
+}
