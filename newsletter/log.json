@@ -109,5 +109,18 @@
   "preview_text": "Scottish sales agreed are level with last year. What could your home sell for?",
   "resend_broadcast_id": "7f74daff-f2f4-4214-8b8d-80a1272c265c",
   "status": "scheduled in Resend by Claude on 2026-12-09 for 2026-12-10 08:00 UK (08:00Z)"
+ },
+ {
+  "type": "newsletter",
+  "issue": 11,
+  "send_date": "2026-12-15",
+  "pillar": "Scottish property process: an accepted offer is not a sale yet (missives, what delays them, settlement, paperwork to gather before listing)",
+  "featured_listing": "17 St Marys Place, Kirkcudbright (compass-estates.co.uk/property/710)",
+  "refer_a_friend": false,
+  "blog": "https://duncanure.co.uk/blog/estate-agents-annan.html",
+  "subject": "An accepted offer is not a sale yet",
+  "preview_text": "What missives are, what slows them down, and a Kirkcudbright house with a balcony",
+  "resend_broadcast_id": "5a57c000-0a5b-49c6-9507-27f825ca2806",
+  "status": "scheduled in Resend by Claude on 2026-12-14 for 2026-12-15 08:00 UK (08:00Z); list sync: 0 new contacts (HubSpot list 20 = 412, none added since import); segment 414 contacts, 19 unsubscribed"
  }
 ]

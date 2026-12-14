@@ -1,0 +1,37 @@
+{
+ "title": "Your Compass Guide, December 2026, Issue 11",
+ "preview_text": "What missives are, what slows them down, and a Kirkcudbright house with a balcony",
+ "issue_line": "Issue 11 &nbsp;&middot;&nbsp; December 2026",
+ "blocks": [
+  {"type": "eyebrow_heading", "eyebrow": "In this issue", "heading": "An accepted offer is not a sale yet"},
+  {"type": "text", "paras": [
+   "When your agent rings to say an offer has been accepted, it feels like the finish line. In Scotland it is not quite there. Until missives are concluded, neither you nor your buyer is legally bound, and either of you can still walk away. Most sales get through this stage without trouble, but the weeks in between are where a sale can stall, and much of that comes down to preparation you can do before your home goes on the market.",
+   "Missives are the formal letters exchanged between your solicitor and the buyer&rsquo;s solicitor. The buyer&rsquo;s solicitor puts the offer in writing, yours replies with a qualified acceptance setting out your terms, and the letters go back and forth until everything is agreed: the price, the date of entry, what is included in the sale and any conditions. When the final letter is sent, missives are concluded and the contract is binding on both sides.",
+   "The things that slow this stage down are usually predictable. Alterations without the paperwork to match are the most common: an extension, a loft conversion or a structural wall taken out normally needs a building warrant and a completion certificate, and if those cannot be found, the buyer&rsquo;s solicitor will ask questions. Guarantees for damp proofing, timber treatment or a new roof that nobody can lay hands on cause similar delays. On the buyer&rsquo;s side, the usual hold-up is a mortgage offer that takes longer than expected.",
+   "Settlement is the day it all comes together. The buyer&rsquo;s solicitor sends the funds, yours pays off any mortgage, and the keys are handed over. The date of entry is agreed in the missives. It is often somewhere between six and twelve weeks after an offer is accepted, though it can be shorter or longer to suit both sides.",
+   "If you are thinking about selling in the spring, the most useful thing you can do this winter is gather your paperwork: the name of the solicitor who handled your purchase, building warrants and completion certificates for any work you have had done, and any guarantees. Finding these now costs nothing and can save weeks later. From the day an offer is accepted to the day you hand over the keys, I stay in touch with both solicitors and the buyer, so you hear from me first if anything needs your attention.",
+   "And if you would like to know what your home could sell for before you plan anything, I can give you a figure based on recent sales near you. There is no obligation to proceed."]},
+  {"type": "author"},
+  {"type": "button", "text": "Book a valuation", "url": "https://duncanure.co.uk/valuation"},
+  {"type": "divider"},
+  {"type": "eyebrow_heading", "eyebrow": "Featured listing", "heading": "A two bedroom house with its own balcony in Kirkcudbright"},
+  {"type": "image", "src": "https://compassestates.10ninety.co.uk/PublicPropertyMedia/DisplayImage/16665?cropToFill=false&amp;useLargePhoto=true", "alt": "St Marys Place, Kirkcudbright, a two bedroom terraced house", "link": "https://www.compass-estates.co.uk/property/710/2-bed-terraced-house-for-sale-st-marys-place-townend-kirkcudbright/", "width": 520, "height": 347},
+  {"type": "text", "paras": [
+   "This two bedroom terraced house on St Marys Place sits on a quiet residential street a short walk from the centre of Kirkcudbright. It is a house that has not shied away from colour, and it has two things not often found in a house this size: a private balcony and a walk-in dressing area, both off the main bedroom.",
+   "The reception room on the ground floor has a period fireplace with fitted shelving in the alcoves on either side. The kitchen has been refitted with charcoal units and brass detailing, a marble effect floor and a breakfast bar for two, with a window over the sink looking out to greenery. There is a separate WC on the ground floor.",
+   "Upstairs, French doors open from the main bedroom onto the balcony, which is laid with artificial lawn, screened for privacy and big enough for seating, with views over neighbouring gardens and trees. The dressing area is fitted with hanging rails and shelving. The second bedroom is on the top floor, and the shower room has a walk-in shower, a vanity unit and a heated towel rail. Heating is mains gas, parking is on the street, and the council tax band is B.",
+   "Kirkcudbright&rsquo;s Georgian streets, harbour and galleries are all within walking distance.",
+   "<strong>Offers over &pound;160,000.</strong> The Home Report is available on request.",
+   "View the full listing and photos on <a href=\"https://www.compass-estates.co.uk/property/710/2-bed-terraced-house-for-sale-st-marys-place-townend-kirkcudbright/\" target=\"_blank\" style=\"color:#363c52;text-decoration:underline;\">compass-estates.co.uk</a>."]},
+  {"type": "divider"},
+  {"type": "eyebrow_heading", "eyebrow": "From the blog", "heading": "Selling a home in Annan: prices and buyer demand"},
+  {"type": "text", "paras": [
+   "If you own a home in Annan, your next buyer may well be commuting into Carlisle. This week&rsquo;s post looks at what homes in the town have sold for over the last year, who is buying, and why a valuation from 2023 or earlier is probably out of date.",
+   "It also covers how to price and market a home so it reaches buyers on both sides of the border."]},
+  {"type": "button", "text": "Read the full post", "url": "https://duncanure.co.uk/blog/estate-agents-annan.html"},
+  {"type": "divider"},
+  {"type": "eyebrow_heading", "eyebrow": "Our latest listings", "heading": "Everything we have on the market", "align": "center"},
+  {"type": "text", "align": "center", "paras": ["Browse everything we have on the market right now in Dumfries &amp; Galloway and beyond."]},
+  {"type": "button", "text": "Have a look", "url": "https://www.compass-estates.co.uk/sales/"}
+ ]
+}
