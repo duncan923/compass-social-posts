@@ -25,7 +25,7 @@ section{{position:relative;width:1080px;height:1350px;overflow:hidden;background
 .serif{{font-family:'Ivar Soft','Cormorant Garamond',Georgia,serif;font-weight:600}}
 """
 LOGO_W = f"file://{DS}/assets/logo-white.png"; LOGO_N = f"file://{DS}/assets/logo-navy.png"
-RAYS = f"file://{DS}/assets/bg-rays-navy.png"; SYM = f"file://{DS}/assets/symbol-gold.png"
+RAYS_L = f"file://{DS}/assets/bg-rays-light.png"; RAYS = f"file://{DS}/assets/bg-rays-navy.png"; SYM = f"file://{DS}/assets/symbol-gold.png"
 e = html.escape
 
 def photo(p, h=810):
@@ -159,14 +159,15 @@ def stat3(p):
 <div style="position:absolute;left:64px;bottom:64px;font-size:22px;color:rgba(255,255,255,.85)">Book a free valuation at <span style="color:{GOLD}">duncanure.co.uk/valuation</span></div><img src="{LOGO_W}" style="position:absolute;right:64px;bottom:64px;height:70px">'''
 
 def coming(p):
-    """Coming soon teaser for one or more homes: photo, badge, one navy card per home."""
-    cards = ''.join(f'<div style="flex:1;background:{INK};border-radius:6px;border-top:4px solid {GOLD};padding:30px 30px 32px"><div style="font-weight:600;font-size:22px;letter-spacing:.12em;color:{GOLD}">{e(a)}</div><div class="serif" style="font-size:46px;line-height:1.1;color:#fff;margin-top:14px">{e(b)}</div></div>' for a,b in p['homes'])
-    cap = f'<div style="position:absolute;top:586px;right:64px;font-size:20px;color:#fff;background:rgba(37,42,58,.75);padding:8px 14px;border-radius:3px">{e(p["photo_note"])}</div>' if p.get('photo_note') else ''
-    return f'''{img(ph(p),0,0,1080,700,p.get('pos','center'))}<div style="position:absolute;top:580px;left:0;right:0;height:120px;background:linear-gradient(180deg,rgba(37,42,58,0),{NAVY})"></div>{badge('COMING SOON')}{cap}
-<div class="serif" style="position:absolute;top:716px;left:64px;right:64px;font-size:68px;line-height:1.05;color:#fff">{e(p['headline'])}</div>
-<div style="position:absolute;top:826px;left:64px;right:64px;display:flex;gap:24px">{cards}</div>
-<div style="position:absolute;left:64px;top:1096px;background:{GOLD};color:{INK};border-radius:3px;font-weight:700;font-size:22px;letter-spacing:.06em;padding:22px 30px">DM ME FOR AN EARLY VIEWING</div>
-{SELLER_FOOT}'''
+    """Coming soon teaser with no property photos: light starburst ground, one navy card per home."""
+    cards = ''.join(f'<div style="background:{INK};border-radius:6px;border-left:6px solid {GOLD};padding:38px 44px 42px;margin-top:{0 if i==0 else 28}px;box-shadow:0 12px 36px rgba(54,60,82,.15)"><div style="font-weight:600;font-size:26px;letter-spacing:.12em;color:{GOLD}">{e(a)}</div><div class="serif" style="font-size:68px;line-height:1.08;color:#fff;margin-top:14px">{e(b)}</div></div>' for i,(a,b) in enumerate(p['homes']))
+    return f'''<div style="position:absolute;inset:0;background:{OFF} url({RAYS_L}) center/cover no-repeat"></div>
+<div style="position:absolute;top:72px;left:64px;background:{NAVY};border-left:4px solid {GOLD};border-radius:3px;color:#fff;font-weight:600;font-size:28px;letter-spacing:.12em;padding:16px 24px">COMING SOON</div>
+<img src="{SYM}" style="position:absolute;top:60px;right:64px;width:88px;height:88px;object-fit:contain">
+<div class="serif" style="position:absolute;top:200px;left:64px;right:64px;font-size:100px;line-height:1.04;color:{INK}">{e(p['headline'])}</div>
+<div style="position:absolute;top:470px;left:64px;right:64px">{cards}</div>
+<div style="position:absolute;left:64px;top:1070px;background:{GOLD};color:{INK};border-radius:3px;font-weight:700;font-size:24px;letter-spacing:.06em;padding:24px 34px">DM ME FOR AN EARLY VIEWING</div>
+{foot_seller(False)}'''
 
 def greeting(p):
     """Plain seasonal greeting: navy, starburst, symbol, logo. No sales message."""
