@@ -5,6 +5,8 @@ spec = importlib.util.spec_from_file_location('posts', B/'posts.py'); m = import
 
 BUYER = "DM me, or call or WhatsApp 07513 901 909, to book a viewing."
 def build(p):
+    if p['kind'] == 'brand':  # captions written out in full, no automatic CTA
+        return p['fb'], p['ig']
     if p['kind'] == 'listing':
         fb = [p['hook'], p['body'], BUYER, f"Full details and the video tour: {p['url']}", (f"Council tax band {p['ctax']}." if p.get('ctax') else p.get('rv','')), m.SELLER_FB, p['tags']]
         ig = [p['hook'], p['body'], BUYER, "Full details on compass-estates.co.uk", (f"Council tax band {p['ctax']}." if p.get('ctax') else p.get('rv','')), m.SELLER_IG, p['tags']]

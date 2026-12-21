@@ -148,7 +148,7 @@ def seller_light(p):
     return f'''<div style="position:absolute;inset:0;background:{OFF}"></div>{img(SP2/p['sphoto'],0,0,1080,700,p.get('pos','center'))}<div style="position:absolute;left:0;right:0;top:700px;height:6px;background:{GOLD}"></div>
 <div style="position:absolute;top:750px;left:64px;right:64px">{eyebrow(p['eyebrow'], INK)}<div class="serif" style="font-size:64px;line-height:1.06;color:{INK};margin-top:16px">{e(p['headline'])}</div></div>
 <div style="position:absolute;top:1010px;left:64px;right:64px;display:flex">{cols}</div>
-<div style="position:absolute;left:64px;right:64px;bottom:56px;border-top:1px solid rgba(54,60,82,.14);padding-top:20px;display:flex;justify-content:space-between;align-items:flex-end"><div><div style="font-weight:600;font-size:18px;letter-spacing:.12em;color:{GOLDTXT}">BOOK YOUR FREE VALUATION</div><div class="serif" style="font-size:40px;color:{INK};margin-top:4px">duncanure.co.uk/valuation</div></div><img src="{LOGO_N}" style="height:52px"></div>'''
+<div style="position:absolute;left:64px;right:64px;bottom:56px;border-top:1px solid rgba(54,60,82,.14);padding-top:20px;display:flex;justify-content:space-between;align-items:flex-end"><div><div style="font-weight:600;font-size:18px;letter-spacing:.12em;color:{GOLDTXT}">{p.get('foot_label','BOOK YOUR FREE VALUATION')}</div><div class="serif" style="font-size:40px;color:{INK};margin-top:4px">{p.get('foot_url','duncanure.co.uk/valuation')}</div></div><img src="{LOGO_N}" style="height:52px"></div>'''
 
 def stat3(p):
     """Off-white top with three navy stat cards, photo below."""
@@ -158,8 +158,25 @@ def stat3(p):
 <div class="serif" style="position:absolute;left:64px;bottom:170px;font-size:60px;line-height:1.08;color:#fff">{e(p['closing'])}</div>
 <div style="position:absolute;left:64px;bottom:64px;font-size:22px;color:rgba(255,255,255,.85)">Book a free valuation at <span style="color:{GOLD}">duncanure.co.uk/valuation</span></div><img src="{LOGO_W}" style="position:absolute;right:64px;bottom:64px;height:70px">'''
 
+def coming(p):
+    """Coming soon teaser for one or more homes: photo, badge, one navy card per home."""
+    cards = ''.join(f'<div style="flex:1;background:{INK};border-radius:6px;border-top:4px solid {GOLD};padding:30px 30px 32px"><div style="font-weight:600;font-size:22px;letter-spacing:.12em;color:{GOLD}">{e(a)}</div><div class="serif" style="font-size:46px;line-height:1.1;color:#fff;margin-top:14px">{e(b)}</div></div>' for a,b in p['homes'])
+    cap = f'<div style="position:absolute;top:586px;right:64px;font-size:20px;color:#fff;background:rgba(37,42,58,.75);padding:8px 14px;border-radius:3px">{e(p["photo_note"])}</div>' if p.get('photo_note') else ''
+    return f'''{img(ph(p),0,0,1080,700,p.get('pos','center'))}<div style="position:absolute;top:580px;left:0;right:0;height:120px;background:linear-gradient(180deg,rgba(37,42,58,0),{NAVY})"></div>{badge('COMING SOON')}{cap}
+<div class="serif" style="position:absolute;top:716px;left:64px;right:64px;font-size:68px;line-height:1.05;color:#fff">{e(p['headline'])}</div>
+<div style="position:absolute;top:826px;left:64px;right:64px;display:flex;gap:24px">{cards}</div>
+<div style="position:absolute;left:64px;top:1096px;background:{GOLD};color:{INK};border-radius:3px;font-weight:700;font-size:22px;letter-spacing:.06em;padding:22px 30px">DM ME FOR AN EARLY VIEWING</div>
+{SELLER_FOOT}'''
+
+def greeting(p):
+    """Plain seasonal greeting: navy, starburst, symbol, logo. No sales message."""
+    return f'''<div style="position:absolute;inset:0;background:url({RAYS}) center/150% no-repeat;opacity:.45"></div><div style="position:absolute;inset:48px;border:1px solid rgba(224,185,64,.6)"></div>
+<div style="position:absolute;top:300px;left:100px;right:100px;text-align:center"><img src="{SYM}" style="width:150px;height:150px;object-fit:contain"><div class="serif" style="font-size:136px;line-height:1.04;color:#fff;margin-top:56px">{e(p['headline'])}</div><div style="width:64px;height:2px;background:{GOLD};margin:48px auto 0"></div><div style="font-size:32px;line-height:1.5;color:rgba(255,255,255,.85);margin-top:40px">{e(p['sub'])}</div></div>
+<img src="{LOGO_W}" style="position:absolute;left:50%;transform:translateX(-50%);bottom:110px;height:84px">'''
+
 R = dict(SELLER=seller, REVIEW2=review2, T1=t1, T5=t5, CTA=cta, REVIEW=review, STAT=stat,
-         HERO=hero, LIGHT=light, FIGURE=figure, FEATURES=features, SPLIT=split, SELLER_LIGHT=seller_light, STAT3=stat3)
+         HERO=hero, LIGHT=light, FIGURE=figure, FEATURES=features, SPLIT=split, SELLER_LIGHT=seller_light, STAT3=stat3,
+         COMING=coming, GREETING=greeting)
 
 async def main():
     from playwright.async_api import async_playwright
