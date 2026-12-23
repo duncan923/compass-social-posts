@@ -124,16 +124,25 @@
   "status": "scheduled in Resend by Claude on 2026-12-14 for 2026-12-15 08:00 UK (08:00Z); list sync: 0 new contacts (HubSpot list 20 = 412, none added since import); segment 414 contacts, 19 unsubscribed"
  },
  {
-   "type": "newsletter",
-   "issue": 12,
-   "send_date": "2026-12-22",
-   "pillar": "Market insight: national asking price headline (Rightmove, 14 Dec 2026) against local sold prices (ONS, updated 16 Dec 2026: Dumfries and Galloway average 171,000 in October 2026, up 2.6% vs 3.1% Scotland; provisional); Bank Rate held at 4% on 17 Dec 2026",
-   "featured_listing": "Malin, Glencaple Road, Dumfries (compass-estates.co.uk/property/685)",
-   "refer_a_friend": true,
-   "blog": "https://duncanure.co.uk/blog/selling-a-house-in-december.html",
-   "subject": "The price headline that isn't about your house",
-   "preview_text": "What prices did in Dumfries & Galloway, plus a four bedroom house near Dumfries",
-   "resend_broadcast_id": "3d386888-b09b-4605-97cb-6bdddbbf7cdb",
-   "status": "scheduled in Resend by Claude on 2026-12-21 for 2026-12-22 08:00 UK (08:00Z), referral line changed to get in touch before Christmas at Dunc's request and rescheduled for the same time; list sync: 0 new contacts (HubSpot list 20 = 412); segment 414 contacts, 28 unsubscribed"
+  "type": "newsletter",
+  "issue": 12,
+  "send_date": "2026-12-22",
+  "pillar": "Market insight: national asking price headline (Rightmove, 14 Dec 2026) against local sold prices (ONS, updated 16 Dec 2026: Dumfries and Galloway average 171,000 in October 2026, up 2.6% vs 3.1% Scotland; provisional); Bank Rate held at 4% on 17 Dec 2026",
+  "featured_listing": "Malin, Glencaple Road, Dumfries (compass-estates.co.uk/property/685)",
+  "refer_a_friend": true,
+  "blog": "https://duncanure.co.uk/blog/selling-a-house-in-december.html",
+  "subject": "The price headline that isn't about your house",
+  "preview_text": "What prices did in Dumfries & Galloway, plus a four bedroom house near Dumfries",
+  "resend_broadcast_id": "3d386888-b09b-4605-97cb-6bdddbbf7cdb",
+  "status": "scheduled in Resend by Claude on 2026-12-21 for 2026-12-22 08:00 UK (08:00Z), referral line changed to get in touch before Christmas at Dunc's request and rescheduled for the same time; list sync: 0 new contacts (HubSpot list 20 = 412); segment 414 contacts, 28 unsubscribed"
+ },
+ {
+  "type": "valuation",
+  "send_date": "2026-12-24",
+  "reason": "Market fact: RICS Residential Market Survey November 2026 (published 10 Dec 2026, via Project Scotland, checked 23 Dec 2026): new instructions in Scotland net balance -12% through November; a Dumfries and Galloway valuer (Galbraith) reported fewer sellers planning ahead for spring, so fewer homes for buyers to compare with early in the new year",
+  "subject": "Fewer sellers are planning ahead for spring",
+  "preview_text": "Fewer homes are coming to market in Scotland. That works in your favour.",
+  "resend_broadcast_id": "cff239c6-35be-4328-8a10-0b1d904e2a6f",
+  "status": "scheduled in Resend by Claude on 2026-12-23 for 2026-12-24 08:00 UK (08:00Z); list sync: 0 new contacts (HubSpot list 20 = 412); segment 414 contacts, 31 unsubscribed"
  }
 ]

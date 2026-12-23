@@ -1,0 +1,14 @@
+{
+ "title": "Fewer sellers are planning ahead for spring",
+ "preview_text": "Fewer homes are coming to market in Scotland. That works in your favour.",
+ "issue_line": null,
+ "blocks": [
+  {"type": "text", "paras": [
+   "The latest RICS survey, published on 10 December, shows fewer homes coming to market in Scotland through November. A Dumfries and Galloway valuer in the survey noted fewer sellers planning ahead for spring.",
+   "If you are ready early in the new year, there will be fewer homes for buyers to compare yours with.",
+   "A valuation gives you a free, no-obligation price for your home from the agent who would sell it, in person. I will come to you, look round properly and give you an honest figure.",
+   "Have a good Christmas."]},
+  {"type": "button", "text": "Book your free valuation", "url": "https://duncanure.co.uk/valuation"},
+  {"type": "signoff", "name": "Duncan"}
+ ]
+}
