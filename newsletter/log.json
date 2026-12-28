@@ -144,5 +144,18 @@
   "preview_text": "Fewer homes are coming to market in Scotland. That works in your favour.",
   "resend_broadcast_id": "cff239c6-35be-4328-8a10-0b1d904e2a6f",
   "status": "scheduled in Resend by Claude on 2026-12-23 for 2026-12-24 08:00 UK (08:00Z); list sync: 0 new contacts (HubSpot list 20 = 412); segment 414 contacts, 31 unsubscribed"
+ },
+ {
+  "type": "newsletter",
+  "issue": 13,
+  "send_date": "2026-12-29",
+  "pillar": "Preparing your home: seeing your house the way a buyer does (outside light and path for dark winter viewings, light, warmth, clutter, what not to spend on)",
+  "featured_listing": "Stable Cottage, East Linnbridgeford, near Waterbeck (compass-estates.co.uk/property/434)",
+  "refer_a_friend": false,
+  "blog": "https://duncanure.co.uk/blog/home-report-validity-scotland.html",
+  "subject": "The things in your house you stopped seeing",
+  "preview_text": "Seeing your home the way a buyer will, plus a cottage with stables near Waterbeck",
+  "resend_broadcast_id": "cd15a48c-7477-43ce-bc1e-3ffa69487db6",
+  "status": "scheduled in Resend by Claude on 2026-12-28 for 2026-12-29 08:00 UK (08:00Z); list sync: 0 new contacts (HubSpot list 20 = 412); segment 414 contacts, 34 unsubscribed"
  }
 ]
