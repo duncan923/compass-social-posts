@@ -1,7 +1,7 @@
 import json, html, os, datetime as dt
 WEEK=os.environ['CS_WEEK']; w=json.load(open(os.path.join(WEEK,'out','week.json'))); e=html.escape
 TITLE=os.environ.get('CS_TITLE','Compass Week Posts')
-TYPE={'T1':'Listing','T5':'Proof: under offer','CTA':'Seller','REVIEW':'Review','STAT':'Proof: price and speed','REVIEW2':'Review','SELLER':'Seller','HERO':'Listing','LIGHT':'Listing','FIGURE':'Listing','FEATURES':'Listing','SPLIT':'Seller','SELLER_LIGHT':'Seller','STAT3':'Proof','COMING':'Coming soon','GREETING':'Christmas'}
+TYPE={'T1':'Listing','T5':'Proof: under offer','CTA':'Seller','REVIEW':'Review','STAT':'Proof: price and speed','REVIEW2':'Review','SELLER':'Seller','HERO':'Listing','LIGHT':'Listing','FIGURE':'Listing','FEATURES':'Listing','SPLIT':'Seller','SELLER_LIGHT':'Seller','STAT3':'Proof','COMING':'Coming soon','GREETING':'Greeting'}
 cards=[]
 for p in sorted(w,key=lambda x:x['slot']):
     d=dt.datetime.fromisoformat(p['slot'])
