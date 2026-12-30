@@ -157,5 +157,14 @@
   "preview_text": "Seeing your home the way a buyer will, plus a cottage with stables near Waterbeck",
   "resend_broadcast_id": "cd15a48c-7477-43ce-bc1e-3ffa69487db6",
   "status": "scheduled in Resend by Claude on 2026-12-28 for 2026-12-29 08:00 UK (08:00Z); list sync: 0 new contacts (HubSpot list 20 = 412); segment 414 contacts, 34 unsubscribed"
+ },
+ {
+  "type": "valuation",
+  "send_date": "2026-12-31",
+  "reason": "Local market fact: Galbraith 2026 transactions review (Project Scotland, published 22 Dec 2026, checked 30 Dec 2026) named Dumfries & Galloway and Perthshire the most sought-after parts of the country; good position to start from for a 2027 sale",
+  "subject": "Buyers sought out Dumfries & Galloway in 2026",
+  "preview_text": "One of 2026's most sought-after areas. What could your home sell for in 2027?",
+  "resend_broadcast_id": "ab61e5aa-3086-42fa-9864-f235adf82916",
+  "status": "scheduled in Resend by Claude on 2026-12-30 for 2026-12-31 08:00 UK (08:00Z); list sync: 0 new contacts (HubSpot list 20 = 412); segment 414 contacts, 35 unsubscribed"
  }
 ]
