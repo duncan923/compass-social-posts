@@ -8,6 +8,8 @@ Spec:
   "title": "internal title",
   "preview_text": "under 90 characters",
   "issue_line": "Issue 10 · December 2026"   (omit or null for valuation emails),
+  "masthead": "New on the market"            (optional; default "Your Compass Guide"),
+  "strapline": "Just listed with ..."        (optional; default is the newsletter strapline),
   "blocks": [
     {"type": "eyebrow_heading", "eyebrow": "In this issue", "heading": "...", "align": "left|center"},
     {"type": "text", "paras": ["plain text, may contain <a>, <strong>, <em>", "..."], "align": "left|center"},
@@ -103,8 +105,11 @@ def build(spec):
     issue_html = (f'<p style="font-family:{SANS};font-size:13px;color:{GOLD};line-height:1.5;margin-top:0;margin-right:0;'
                   f'margin-bottom:28px;margin-left:0;text-align:center;letter-spacing:1px;">{issue}</p>') if issue else \
         '<div style="height:14px;line-height:14px;font-size:0;">&nbsp;</div>'
-    out = (HERE / "base.html").read_text()
+    out = (HERE / "base.html").read_text(encoding="utf-8")
     out = out.replace("{{TITLE}}", html.escape(spec.get("title", "Your Compass Guide")))
+    out = out.replace("{{MASTHEAD}}", html.escape(spec.get("masthead") or "Your Compass Guide"))
+    out = out.replace("{{STRAPLINE}}", html.escape(
+        spec.get("strapline") or "Property insight from Duncan Ure, Compass Estates"))
     out = out.replace("{{PREVIEW_TEXT}}", html.escape(spec.get("preview_text", "")))
     out = out.replace("{{ISSUE_LINE}}", issue_html).replace("{{CONTENT}}", "\n".join(rows))
     leftover = [m for m in re.findall(r"\{\{[^}]*\}\}", out) if "RESEND_UNSUBSCRIBE_URL" not in m]
@@ -118,6 +123,6 @@ def build(spec):
 
 
 if __name__ == "__main__":
-    spec = json.loads(Path(sys.argv[1]).read_text())
-    Path(sys.argv[2]).write_text(build(spec))
+    spec = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    Path(sys.argv[2]).write_text(build(spec), encoding="utf-8")
     print("ok", sys.argv[2])

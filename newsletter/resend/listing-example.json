@@ -1,0 +1,17 @@
+{
+ "title": "New on the market: Stable Cottage, near Waterbeck",
+ "preview_text": "A cottage with stables and a riding arena near Waterbeck. Offers over £290,000.",
+ "masthead": "New on the market",
+ "strapline": "Just listed with Compass Estates",
+ "issue_line": null,
+ "blocks": [
+  {"type": "eyebrow_heading", "eyebrow": "Stable Cottage, East Linnbridgeford", "heading": "A cottage with stables and a riding arena near Waterbeck"},
+  {"type": "image", "src": "https://compassestates.10ninety.co.uk/PublicPropertyMedia/DisplayImage/14042?cropToFill=false&amp;useLargePhoto=true", "alt": "Stable Cottage, East Linnbridgeford, near Waterbeck", "link": "https://www.compass-estates.co.uk/property/434/3-bed-cottage-for-sale-stable-cottage-east-linnbridgeford/", "width": 520, "height": 347},
+  {"type": "text", "paras": ["<strong>Offers over &pound;290,000</strong>", "Stable Cottage sits in a quiet rural spot near Waterbeck, in the Lockerbie area, and it is set up for anyone with horses. Outside there are stables, a small paddock and a riding arena.", "Inside, the living room has traditional oak beams, and the house has been extended to the rear to give a large kitchen with patio doors onto the garden. There are three bedrooms, a family bathroom and a separate shower room."]},
+  {"type": "button", "text": "View the full listing", "url": "https://www.compass-estates.co.uk/property/434/3-bed-cottage-for-sale-stable-cottage-east-linnbridgeford/"},
+  {"type": "divider"},
+  {"type": "eyebrow_heading", "heading": "Thinking of selling something similar?", "align": "center"},
+  {"type": "text", "align": "center", "paras": ["Book a free valuation and find out what your property could achieve."]},
+  {"type": "button", "text": "Book your free valuation", "url": "https://duncanure.co.uk/valuation"}
+ ]
+}
